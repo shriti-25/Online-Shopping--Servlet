@@ -1,0 +1,25 @@
+connect codesquadzmart/codesquadzmart
+CREATE USER codesquadzmart
+IDENTIFIED BY codesquadzmart;
+
+GRANT CONNECT, RESOURCE TO codesquadzmart;
+
+ALTER USER codesquadzmart
+QUOTA UNLIMITED ON USERS;
+
+CONNECT codesquadzmart/codesquadzmart;
+
+CREATE TABLE cust
+(
+    userId VARCHAR2(20),
+    pass VARCHAR2(20),
+    loginStatus CHAR
+);
+
+CREATE TABLE bank
+(
+    cardno VARCHAR2(20),
+    name VARCHAR2(20)
+);
+
+user ko drop karne ke liye
